@@ -1,3 +1,12 @@
+<img width="142" height="28" alt="githubsponsors" src="https://github.com/user-attachments/assets/5dc0cc7f-c5bb-4888-969f-7b9f777b6915" />
+<img width="175" height="28" alt="email" src="https://github.com/user-attachments/assets/9c300934-b9b7-4a71-a2a9-cf07f5388966" />
+<img width="1200" height="600" alt="adhd-hero-light" src="https://github.com/user-attachments/assets/c068a34a-4074-40d7-9a57-d7301d428c70" />
+<img width="1200" height="600" alt="adhd-hero-dark" src="https://github.com/user-attachments/assets/1d02a6d6-bad3-4ca3-9f39-45b051d0c1b6" />
+<img width="1200" height="660" alt="adhd-signal-light" src="https://github.com/user-attachments/assets/124c2b3b-0f80-43f2-b680-1c8da1312d06" />
+<img width="1200" height="660" alt="adhd-signal-dark" src="https://github.com/user-attachments/assets/e15264ee-830c-41dd-b018-2facf9e1bdc1" />
+<img width="1200" height="260" alt="adhd-end-light" src="https://github.com/user-attachments/assets/ee81b160-f660-495b-9740-828bdd2cdfb0" />
+<img width="1200" height="260" alt="adhd-end-dark" src="https://github.com/user-attachments/assets/d70ab138-ba42-4ca1-900c-2cd5eba6487e" />
+<img width="167" height="28" alt="website" src="https://github.com/user-attachments/assets/1681cb08-e939-419e-a9e5-ba7fbe0c524f" />
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
