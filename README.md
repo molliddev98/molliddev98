@@ -39,13 +39,13 @@
 
 #### Open tabs
 
-- `TAB 01` **[tidewater](https://github.com/sample-user/tidewater)** · Streaming time-series store for sensor fleets. Append-only, compressed, queryable at the edge.  
+- `TAB 01` **[Roblox]([https://github.com/sample-user/tidewater](https://github.com/molliddev98/DylomAdmin))** · Streaming time-series store for sensor fleets. Append-only, compressed, queryable at the edge.  
   <sub>Rust · ★ 2.1k</sub>
 - `TAB 02` **[loom-ui](https://github.com/sample-user/loom-ui)** · Headless component primitives with typed state machines and zero runtime CSS.  
   <sub>TypeScript · ★ 868</sub>
 - `TAB 03` **[kiln](https://github.com/sample-user/kiln)** · Reproducible build cache that fits in a single static binary.  
   <sub>Go · ★ 412</sub>
-- `TAB 04` **[fieldnotes](https://github.com/sample-user/fieldnotes)** · Essays and working notes on distributed systems, written in public.  
+- `TAB 04` **[Linux](https://github.com/sample-user/fieldnotes)** · Essays and working notes on distributed systems, written in public.  
   <sub>MDX · ★ 157</sub>
 
 <p align="center">
