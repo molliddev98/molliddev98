@@ -1,16 +1,16 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Alex Rivera: Systems engineer. I build storage engines and the tools around them. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Zig?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Mollid: Halo! I'm backend engineer at Indonesia. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Zig?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Alex Rivera</b> · Systems engineer. I build storage engines and the tools around them.</p>
-<p align="center"><a href="https://example.com/"><img src="./assets/links/website.svg" alt="example.com" height="28"></a> <a href="mailto:alex@example.com"><img src="./assets/links/email.svg" alt="alex@example.com" height="28"></a></p>
+<p align="center"><b>Mollid</b> · Halo! I'm backend engineer at Indonesia.</p>
+<p align="center"><a href="https://molllidev.vercel.app/"><img src="./assets/links/website.svg" alt="molllidev.vercel.app" height="28"></a> <a href="mailto:molliddev@gmail.com"><img src="./assets/links/email.svg" alt="molliddev@gmail.com" height="28"></a></p>
 
 <p align="center"><b>Support my work</b><br><a href="https://github.com/sponsors/sample-user"><img src="./assets/links/githubsponsors.svg" alt="GitHub Sponsors" height="28"></a></p>
 
-**In focus.** I work on the boring, load-bearing parts of software — storage, build systems, and the protocols in between. Lately that means **tidewater**, a time-series store that runs on hardware most databases would refuse to boot on.
+**In focus.** I work on the boring, load-bearing parts of software — storage, build systems, and the protocols in between. a time-series store that runs on hardware most databases would refuse to boot on.
 
 **Currently hyperfocused on:** Writing a columnar compaction scheduler and a long post about why it was harder than expected.
 
