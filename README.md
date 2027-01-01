@@ -1,23 +1,15 @@
-<img width="142" height="28" alt="githubsponsors" src="https://github.com/user-attachments/assets/5dc0cc7f-c5bb-4888-969f-7b9f777b6915" />
-<img width="175" height="28" alt="email" src="https://github.com/user-attachments/assets/9c300934-b9b7-4a71-a2a9-cf07f5388966" />
-<img width="1200" height="600" alt="adhd-hero-light" src="https://github.com/user-attachments/assets/c068a34a-4074-40d7-9a57-d7301d428c70" />
-<img width="1200" height="600" alt="adhd-hero-dark" src="https://github.com/user-attachments/assets/1d02a6d6-bad3-4ca3-9f39-45b051d0c1b6" />
-<img width="1200" height="660" alt="adhd-signal-light" src="https://github.com/user-attachments/assets/124c2b3b-0f80-43f2-b680-1c8da1312d06" />
-<img width="1200" height="660" alt="adhd-signal-dark" src="https://github.com/user-attachments/assets/e15264ee-830c-41dd-b018-2facf9e1bdc1" />
-<img width="1200" height="260" alt="adhd-end-light" src="https://github.com/user-attachments/assets/ee81b160-f660-495b-9740-828bdd2cdfb0" />
-<img width="1200" height="260" alt="adhd-end-dark" src="https://github.com/user-attachments/assets/d70ab138-ba42-4ca1-900c-2cd5eba6487e" />
-<img width="167" height="28" alt="website" src="https://github.com/user-attachments/assets/1681cb08-e939-419e-a9e5-ba7fbe0c524f" />
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Mollid: Halo! I'm backend engineer at Indonesia. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Zig?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/1d02a6d6-bad3-4ca3-9f39-45b051d0c1b6">
+  <img alt="Mollid: Halo! I'm backend engineer at Indonesia." src="https://github.com/user-attachments/assets/c068a34a-4074-40d7-9a57-d7301d428c70" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>Mollid</b> · Halo! I'm backend engineer at Indonesia.</p>
-<p align="center"><a href="https://molllidev.vercel.app/"><img src="./assets/links/website.svg" alt="molllidev.vercel.app" height="28"></a> <a href="mailto:molliddev@gmail.com"><img src="./assets/links/email.svg" alt="molliddev@gmail.com" height="28"></a></p>
+<p align="center"><a href="https://molllidev.vercel.app/"><img src="https://github.com/user-attachments/assets/1681cb08-e939-419e-a9e5-ba7fbe0c524f" alt="molllidev.vercel.app" height="28"></a>
+<a href="mailto:molliddev@gmail.com"><img src="https://github.com/user-attachments/assets/9c300934-b9b7-4a71-a2a9-cf07f5388966" alt="molliddev@gmail.com" height="28"></a></p>
 
-<p align="center"><b>Support my work</b><br><a href="https://github.com/sponsors/sample-user"><img src="./assets/links/githubsponsors.svg" alt="GitHub Sponsors" height="28"></a></p>
+<p align="center"><b>Support my work</b><br><a href="https://github.com/sponsors/sample-user"><img src="https://github.com/user-attachments/assets/5dc0cc7f-c5bb-4888-969f-7b9f777b6915" alt="GitHub Sponsors" height="28"></a></p>
 
 **In focus.** I work on the boring, load-bearing parts of software — storage, build systems, and the protocols in between. a time-series store that runs on hardware most databases would refuse to boot on.
 
@@ -27,8 +19,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 1,879 contributions on 251 active days, biggest hyperfocus episode 11 days and 146 contributions. Longest streak 14 days, 3,673 stars, 1,830 followers, 13 years on GitHub. Languages: Rust 41%, TypeScript 24%, Go 16%, C 9%, Python 6%." src="./assets/adhd-signal-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/e15264ee-830c-41dd-b018-2facf9e1bdc1">
+  <img alt="The last 365 days as a seismograph" src="https://github.com/user-attachments/assets/124c2b3b-0f80-43f2-b680-1c8da1312d06" width="100%">
 </picture>
 </p>
 
@@ -58,7 +50,7 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
-  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/d70ab138-ba42-4ca1-900c-2cd5eba6487e">
+  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention." src="https://github.com/user-attachments/assets/ee81b160-f660-495b-9740-828bdd2cdfb0" width="100%">
 </picture>
 </p>
