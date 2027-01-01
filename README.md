@@ -39,7 +39,7 @@
 
 #### Open tabs
 
-- `TAB 01` **[Roblox](https://github.com/molliddev98/DylomAdmin)** · Streaming time-series store for sensor fleets. Append-only, compressed, queryable at the edge.  
+- `TAB 01` **[Roblox](https://github.com/molliddev98/DylomAdmin)** · Admin commands gratis untuk Roblox: panel, autocomplete, efek, ban offline, dan lainnya.  
   <sub>Rust · ★ 2.1k</sub>
 - `TAB 02` **[loom-ui](https://github.com/sample-user/loom-ui)** · Headless component primitives with typed state machines and zero runtime CSS.  
   <sub>TypeScript · ★ 868</sub>
