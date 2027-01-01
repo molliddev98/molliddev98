@@ -9,7 +9,7 @@
 <p align="center"><a href="https://molllidev.vercel.app/"><img src="https://github.com/user-attachments/assets/1681cb08-e939-419e-a9e5-ba7fbe0c524f" alt="molllidev.vercel.app" height="28"></a>
 <a href="mailto:molliddev@gmail.com"><img src="https://github.com/user-attachments/assets/9c300934-b9b7-4a71-a2a9-cf07f5388966" alt="molliddev@gmail.com" height="28"></a></p>
 
-<p align="center"><b>Support my work</b><br><a href="https://github.com/sponsors/sample-user"><img src="https://github.com/user-attachments/assets/5dc0cc7f-c5bb-4888-969f-7b9f777b6915" alt="GitHub Sponsors" height="28"></a></p>
+<p align="center"><b>Support my work</b><br><a href="https://github.com/molliddev98"><img src="https://github.com/user-attachments/assets/5dc0cc7f-c5bb-4888-969f-7b9f777b6915" alt="GitHub Sponsors" height="28"></a></p>
 
 **In focus.** I work on the boring, load-bearing parts of software — storage, build systems, and the protocols in between. a time-series store that runs on hardware most databases would refuse to boot on.
 
@@ -39,14 +39,12 @@
 
 #### Open tabs
 
-- `TAB 01` **[Roblox](https://github.com/molliddev98/DylomAdmin)** · Admin commands gratis untuk Roblox: panel, autocomplete, efek, ban offline, dan lainnya.  
-  <sub>Rust · ★ 2.1k</sub>
-- `TAB 02` **[loom-ui](https://github.com/sample-user/loom-ui)** · Headless component primitives with typed state machines and zero runtime CSS.  
-  <sub>TypeScript · ★ 868</sub>
-- `TAB 03` **[kiln](https://github.com/sample-user/kiln)** · Reproducible build cache that fits in a single static binary.  
-  <sub>Go · ★ 412</sub>
-- `TAB 04` **[Linux](https://github.com/sample-user/fieldnotes)** · Essays and working notes on distributed systems, written in public.  
-  <sub>MDX · ★ 157</sub>
+- `TAB 01` **[Roblox](https://github.com/molliddev98/DylomAdmin)** · Admin commands gratis untuk Roblox: panel, autocomplete, efek, ban offline, dan lainnya.
+<sub>Luau</sub>
+- `TAB 02` **[loom-ui](https://github.com/sample-user/loom-ui)** · Headless component primitives with typed state machines and zero runtime CSS.
+<sub>TypeScript</sub>
+- `TAB 03` **[kiln](https://github.com/sample-user/kiln)** · Reproducible build cache that fits in a single static binary.   
+- `TAB 04` **[Linux](https://github.com/sample-user/fieldnotes)** · Essays and working notes on distributed systems, written in public.
 
 <p align="center">
 <picture>
